@@ -1,4 +1,4 @@
-# Hi I'm Ali | I do practice on bachelor computer science 
+# Hi I'm Ali | I practice on bachelor computer science 
 
 ### Software Development · Full-Stack Engineering · Applied AI
 
