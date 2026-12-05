@@ -1,4 +1,4 @@
-# Ammaqouliqp
+# Hi I'm Ali | I do practice on bachelor computer science 
 
 ### Software Development · Full-Stack Engineering · Applied AI
 
