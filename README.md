@@ -1,4 +1,4 @@
-# Hi I'm Ali | I practice on bachelor computer science 
+# Hi I'm Ali | I'm pursuing a bachelor's degree in computer science.
 
 ### Software Development · Full-Stack Engineering · Applied AI
 
